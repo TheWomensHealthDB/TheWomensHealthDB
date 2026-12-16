@@ -18,13 +18,13 @@
     "Temporal Validity - Follow-up Interval":"New sample selected anually (cross sectional)"
   },
   {
-    "Cohort":"Heath and Retirement Study (HRS)",
+    "Cohort":"Health and Retirement Study (HRS)",
     "Classification Validity - Procedure Separation Type":"Type 3",
     "Temporal Validity - Collection Design":"Retrospective",
     "Temporal Validity - Follow-up Interval":"Biennial"
   },
   {
-    "Cohort":"Candadian Longitudinal Study On Aging (CLSA)",
+    "Cohort":"Canadian Longitudinal Study On Aging (CLSA)",
     "Classification Validity - Procedure Separation Type":"Type 1",
     "Temporal Validity - Collection Design":"Retrospective",
     "Temporal Validity - Follow-up Interval":"Triennial"
@@ -171,12 +171,84 @@
     "Cohort":"Sex, Age, GABA, Episodic Memory (SAGE) ",
     "Classification Validity - Procedure Separation Type":"Type 1",
     "Temporal Validity - Collection Design":"Retrospective",
-    "Temporal Validity - Follow-up Interval":""
+    "Temporal Validity - Follow-up Interval":"Cross sectional"
   },
   {
     "Cohort":"The English Longitudinal Study of Aging (ELSA)",
     "Classification Validity - Procedure Separation Type":"Type 2",
     "Temporal Validity - Collection Design":"Primarily prospective",
     "Temporal Validity - Follow-up Interval":"Biennial"
+  },
+  {
+    "Cohort":"Framingham Heart Study (FHS)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Prospective",
+    "Temporal Validity - Follow-up Interval":"Biennial"
+  },
+  {
+    "Cohort":"Multi-Ethnic Study of Atherosclerosis (MESA)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Prospective",
+    "Temporal Validity - Follow-up Interval":"Every 1.5 - 6 years"
+  },
+  {
+    "Cohort":"Atherosclerosis Risk in Communities (ARIC)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Prospective",
+    "Temporal Validity - Follow-up Interval":"6 months - 2 years"
+  },
+  {
+    "Cohort":"British Birth Cohort: 1946 (NSHD)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Prospective",
+    "Temporal Validity - Follow-up Interval":"Every 1 - 10 years"
+  },
+  {
+    "Cohort":"British Birth Cohort: 1958 (NCDS)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Prospective",
+    "Temporal Validity - Follow-up Interval":"Every 2 - 10 years"
+  },
+  {
+    "Cohort":"British Birth Cohort: 1970 (BCS70)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Prospective",
+    "Temporal Validity - Follow-up Interval":"Every 4 - 6 years"
+  },
+  {
+    "Cohort":"Alzheimer's Disease Research Centers (ADRC)",
+    "Classification Validity - Procedure Separation Type":"Type 2",
+    "Temporal Validity - Collection Design":"Primarily prospective",
+    "Temporal Validity - Follow-up Interval":"Annual"
+  },
+  {
+    "Cohort":"Wisconsin Registry of Alzheimer's Prevention (WRAP)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Primarily prospective",
+    "Temporal Validity - Follow-up Interval":"Every 2 - 4 years"
+  },
+  {
+    "Cohort":"Mayo Clinic Study of Aging (MCSA)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Primarily prospective",
+    "Temporal Validity - Follow-up Interval":"Every 15-30 months"
+  },
+  {
+    "Cohort":"Rotterdam Study (ERGO)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Primarily prospective",
+    "Temporal Validity - Follow-up Interval":"Every 3-5 years"
+  },
+  {
+    "Cohort":"MACS\/WIHS Combined Cohort Study (MWCCS)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Primarily prospective",
+    "Temporal Validity - Follow-up Interval":"Every 6 months"
+  },
+  {
+    "Cohort":"Coronary Artery Risk Development in Young Adults Study (CARDIA)",
+    "Classification Validity - Procedure Separation Type":"Type 1",
+    "Temporal Validity - Collection Design":"Prospective",
+    "Temporal Validity - Follow-up Interval":"Biannual"
   }
 ]
